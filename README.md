@@ -17,6 +17,7 @@ Here are some ideas to get you started:
 Eu sou o Emanuel Lemes, estudo no Intituto Federal Catarinense, estou no 1 Ano do curso integrado de Informatica
 
   Umas coisas que eu gosto:
+    
     Minha Mulher, Sendo a primeira coisa que penso todo dia e a 8ª Maravilha do Mundo; 
     Jogos de Preferencia offline;
     Artes como Criação de mapas Fantasiosos;
@@ -24,12 +25,14 @@ Eu sou o Emanuel Lemes, estudo no Intituto Federal Catarinense, estou no 1 Ano d
     Skate, mais para andar quanto fazer manobras (tanto que nem procuro aprender);
     Desenvolver Mundos Fantasiosos;
     
-  Coisas que eu gosto do Curso
+  Coisas que eu gosto do Curso:
+    
     Almoço;
     HSO;
     Os projetos;
 
   Coisa que eu quero seguir:
+    
     Area de informatica e tecnologia;
     Desenvolvimento de mundos(Historias);
     Casar com Minha Mulher
